@@ -1,0 +1,1 @@
+cscript Xls2Csv.vbs -i "E:\tmp\acc1.xls" -o "E:\tmp\acc1.csv"

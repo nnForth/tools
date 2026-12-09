@@ -1,0 +1,1 @@
+@%HOME%\src\spfw\spf385w.exe ~nn/spf.ini %*
